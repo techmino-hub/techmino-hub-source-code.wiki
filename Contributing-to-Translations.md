@@ -53,7 +53,7 @@ export const langNameMap = {
 In `/assets/lang`, duplicate the `en.ts` file by copying it and then pasting it.  
 Then, rename it to something like `(lang_code).ts`. For example, if you're translating into German, it should be named `de.ts`.  
 You don't need to worry about the contents for now, what matters is that you've created that file out of the English language file.  
-We will cover editing the language file in Section 2.
+We will cover editing the language file in [Section 2](#section-2-language-files-and-entries).
 
 ### Binding the language file into i18n
 Now go back to the project folder. You should see a file named `i18n.config.ts`. Open it.  
@@ -111,5 +111,69 @@ After that, modify your newly-pasted line such that it matches with your languag
 
 If you're here, you have successfully set up the translation! Now, it's time to actually translate entries.
 
-## Section 2. Translating the entries
-TODO
+## Section 2. Language files and entries
+Go to your language file. It should be located inside `/assets/lang/`. If not, then you should do the steps in [Section 1](#section-1-adding-a-new-language) if you haven't; and [start a new discussion](https://github.com/techmino-hub/techmino-hub-source-code/discussions) if you have.  
+
+Inside the language file, you should see a line starting with `export default {`, with a bunch of lines underneath that have things between quotation marks `"` or backticks `\``. In general, these are called **strings**, but here, we will refer to each of them as a **language entry**.
+
+### The two different types of strings
+(Note: feel free to skip this portion if you know about JS strings)
+Notice how some of the the strings are in between quotation marks "like this", while others are in between backticks \`like this\`.  
+These are two different kinds of strings, and they can do slightly different things.  
+1. Quotation mark strings cannot span multiple lines.
+```ts
+"hello
+world" // invalid
+```
+
+2. Backticks can span multiple lines.
+```ts
+`# Large Article
+By Techmino Hub
+Hello World` // valid
+```
+
+There are more differences, but it's not very important for translators.
+
+### Markdown strings
+Notice how some of the strings start with `md_`. This signals that the language entry should be processed using Markdown, instead of being served as-is.  
+For example, `Testing **string**` will just be `Testing **string**`, but `md_Testing **string**` will become Testing **string**.  
+Note that the `md_` will be omitted from the final display. If you want to have `md_` in the result, you'll have to have it twice: `md_md_Hello!`  
+Markdown is a pretty simple way to style text. it allows things such as:
+- Styled text
+- List
+- Tables
+- A lot more!
+
+If you want to learn more about Markdown, you can easily search it up on your favorite search engine.
+
+## Section 3. Translating the language entries
+Now for the nitty-gritty: translating the language entries.  
+This part's pretty straightforward; for each language entry in the language file, translate each of them.
+Make sure to only edit the text between the quotation marks `"` or between the backticks `\``.  
+Don't forget to **preserve the starting `md_` if there is one**.  
+Also: **don't add an `md_` where there isn't one yet**. It's not supported and will result in some HTML being rendered as text.  
+
+Here's an example before the translation:  
+```ts
+    nav: {
+      home: "Home",
+      faq: "FAQ",
+      map: "Map",
+      signIn: "Sign In",
+      settings: "Settings"
+    },
+```
+
+Here's an example after translating into Indonesian:
+```ts
+    nav: {
+      home: "Beranda",
+      faq: "FAQ",
+      map: "Peta",
+      signIn: "Masuk",
+      settings: "Peraturan"
+    },
+```
+
+Good luck!
