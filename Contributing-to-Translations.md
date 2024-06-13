@@ -1,4 +1,7 @@
-Below is a guide on how to contribute by translating the site into your language.
+Below is a guide on how to contribute by translating the site into your language.  
+
+## Section 0. Cloning the repository
+There are plenty of tutorials on how to clone a GitHub repository. Look one up on your favorite search engine!
 
 ## Section 1. Adding a new language
 If you're planning to translate this website to a language that this site hasn't been translated into, the first step would be to add the new language into the site.  
@@ -176,4 +179,25 @@ Here's an example after translating into Indonesian:
     },
 ```
 
-Good luck!
+This is by far the most time-consuming part of helping translate the project. Good luck!
+
+## Section 4. Add your contribution
+There are two methods to add your contribution to the project.  
+
+### Making a Pull Request
+Making a pull request is the most surefire way that you'll end up on this repository's contributor list.  
+This requires you to have a GitHub account.  
+This part also assumes you have at least some experience with using Git.  
+If you don't have that, feel free to skip to the second method.
+
+With that out of the way, here are the steps you need to do:
+1. Commit your local changes.
+2. Push your local repository to a remote, such as a GitHub repository.
+3. [Create a pull request](https://github.com/techmino-hub/techmino-hub-source-code/pulls/new)
+
+### Sending your contribution through email
+Alternatively, you can send your `/assets/lang/(language code).ts` file to @Not-A-Normal-Robot's public e-mail. They can help you add your contribution to your project.
+
+## Section 5. Periodically updating your translations (Optional)
+If you're feeling especially helpful, you can help keep the translations up-to-date by periodically cross-check the English language file and your language file and see if there are any missing entries.  
+We would very much appreciate your dedication to keeping the translations up-to-date.
