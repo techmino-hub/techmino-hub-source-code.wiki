@@ -150,6 +150,12 @@ Markdown is a pretty simple way to style text. it allows things such as:
 
 If you want to learn more about Markdown, you can easily search it up on your favorite search engine.
 
+### HTML strings
+If you don't prefix a "markdown-able" string with `md_`, you can use HTML in it.  
+However, it's highly recommended to use Markdown whenever you can.  
+Explaining the HTML syntax is out of the scope of this documentation; you can search up a tutorial on your favorite search engine.  
+Note that some HTML features are disabled for security reasons, particularly ones that can start scripts.
+
 ## Section 3. Translating the language entries
 Now for the nitty-gritty: translating the language entries.  
 This part's pretty straightforward; for each language entry in the language file, translate each of them.
