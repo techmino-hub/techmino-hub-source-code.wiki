@@ -159,7 +159,7 @@ Note that some HTML features are disabled for security reasons, particularly one
 ## Section 3. Translating the language entries
 Now for the nitty-gritty: translating the language entries.  
 This part's pretty straightforward; for each language entry in the language file, translate each of them.
-Make sure to only edit the text between the quotation marks `"` or between the backticks `\``.  
+Make sure to only edit the text between the quotation marks `"` or between the backticks `` ` ``.  
 Don't forget to **preserve the starting `md_` if there is one**.  
 Also: **don't add an `md_` where there isn't one yet**. It's not supported and will result in some HTML being rendered as text.  
 
