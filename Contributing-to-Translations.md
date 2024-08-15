@@ -149,13 +149,12 @@ Markdown is a pretty simple way to style text. it allows things such as:
 - Tables
 - A lot more!
 
-If you want to learn more about Markdown, you can easily search it up on your favorite search engine.
+You can learn more about Markdown [here](https://www.markdownguide.org/cheat-sheet/).
 
 ### HTML strings
 If you don't prefix a "markdown-able" string with `md_`, you can use HTML in it.  
 However, it's highly recommended to use Markdown whenever you can.  
 Explaining the HTML syntax is out of the scope of this documentation; you can search up a tutorial on your favorite search engine.  
-Note that some HTML features are disabled for security reasons, particularly ones that can start scripts.
 
 ### Function entries
 Some language entries may be TypeScript functions. Here's an example:
@@ -226,7 +225,7 @@ With that out of the way, here are the steps you need to do:
 3. [Create a pull request](https://github.com/techmino-hub/techmino-hub-source-code/pulls/new)
 
 ### Sending your contribution through email
-Alternatively, you can send your `/assets/lang/(language code).ts` file to @Not-A-Normal-Robot's public e-mail. They can help you add your contribution to your project.
+Alternatively, you can send your `/assets/lang/(language code).ts` file to [@Not-A-Normal-Robot](https://github.com/Not-A-Normal-Robot)'s public e-mail. They can help you add your contribution to your project.
 
 ## Section 5. Periodically updating your translations (Optional)
 If you're feeling especially helpful, you can help keep the translations up-to-date by periodically cross-check the English language file and your language file and see if there are any missing entries.  
