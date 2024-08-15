@@ -156,6 +156,29 @@ However, it's highly recommended to use Markdown whenever you can.
 Explaining the HTML syntax is out of the scope of this documentation; you can search up a tutorial on your favorite search engine.  
 Note that some HTML features are disabled for security reasons, particularly ones that can start scripts.
 
+### Function entries
+Some language entries may be TypeScript functions. Here's an example:
+```ts
+leaderboard: {
+  scoreDisp: {
+    masterExGrade: ({ named }) => {
+      const val = named('value') as number;
+      const idx = Math.floor(val / 10);
+
+      return [
+        "D","C","B","A","A+","S-","S","S+","S+",
+        "SS","SS","U","U","X","X+"
+      ][idx];
+    }
+  }
+}
+```
+Function language entries are often used to 'transform' a value into another form. In the example above, it converts a grade value (a number) into a string that represents the value. So, a grade value of `1` will get turned into "C", a grade value of `2` will get turned into "B", and so on.
+
+The primary input of a function can be accessed by doing `named('value')`. To output a value to be displayed, simply `return` the value.  
+
+If you aren't experienced at coding, **don't worry!** We know not all translators have programming experience, so you can **ask for help** [on Techmino's official Discord server](https://discord.gg/f9pUvkh). Just tell us what you want the function to do given certain inputs, and we'll be ready to help!
+
 ## Section 3. Translating the language entries
 Now for the nitty-gritty: translating the language entries.  
 This part's pretty straightforward; for each language entry in the language file, translate each of them.
