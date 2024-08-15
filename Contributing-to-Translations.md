@@ -1,7 +1,8 @@
 Below is a guide on how to contribute by translating the site into your language.  
 
-## Section 0. Cloning the repository
-There are plenty of tutorials on how to clone a GitHub repository. Look one up on your favorite search engine!
+## Section 0. Downloading the repository
+The first step to contributing to translations is to [download the source code](https://github.com/techmino-hub/techmino-hub-source-code/archive/refs/heads/main.zip).
+Don't forget to extract the `.zip` file!
 
 ## Section 1. Adding a new language
 If you're planning to translate this website to a language that this site hasn't been translated into, the first step would be to add the new language into the site.  
