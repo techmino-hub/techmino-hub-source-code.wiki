@@ -45,9 +45,11 @@ If the element *has* children *and* a long attribute list, you can use half-tabs
 ```
 
 # SCSS
-SCSS files should be put in `./assets/scss/`.
-Global selectors should be put in `./assets/scss/index.scss`.
-Color variables should be put in `./assets/scss/colors.scss`.
+SCSS is a superset of CSS, so there's basically no reason not to use SCSS.  
+SCSS files should be put in `./assets/scss/`.  
+Global selectors should be put in `./assets/scss/global.scss`.  
+Color variables should be put in `./assets/scss/colors.scss`.  
+Non-color constants should be put in `./assets/scss/consts.scss`.  
 
 # Scripts
 Scripts should always use TypeScript unless it's really needed to not use it.  
